@@ -17,7 +17,7 @@
 }
 
 .fa-star {
-    color: yellow;
+    color: rgba(239, 191, 20, 1);
     margin-right: 4px;
 }
 
@@ -33,17 +33,31 @@
 }
 
 .spans {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* مسافة بين العمودين */
+}
+
+
+
+.column p {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.column img,
+.column i {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
 }
 
 .price {
     display: flex;
     justify-content: space-between;
 }
-
 .span_price {
     font-weight: bold;
 }

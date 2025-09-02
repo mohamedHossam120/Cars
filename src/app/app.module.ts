@@ -17,6 +17,7 @@ import { MainComponent } from './main/main.component';
 import { NgxPaginationModule } from 'ngx-pagination';
 import { CarDetailsComponent } from './car-details/car-details.component';
 import { NotFoundComponent } from './not-found/not-found.component';
+import { Swiper } from 'swiper';
 
 @NgModule({
   declarations: [
@@ -39,7 +40,7 @@ import { NotFoundComponent } from './not-found/not-found.component';
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
-    NgxPaginationModule
+    NgxPaginationModule,
   ],
   providers: [],
   bootstrap: [AppComponent]

@@ -5,8 +5,62 @@ a i {
 footer a:hover {
     text-decoration: underline;
 }
-.bg-blue{
-    background-color: rgb(0, 10, 68);
-    color: rgb(243, 243, 243) !important;
-    margin-top: 100px;
+
+.bg-blue {
+    background-color: rgba(5, 28, 52, 1);
+    color: white;
+}
+
+.fa-location-dot {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+h5 {
+    color: white !important;
+}
+
+li a {
+    color: rgb(214, 214, 214, 1) !important;
+}
+
+.location-icon {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(214, 214, 214, 1);
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.phone-icon {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(214, 214, 214, 1);
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.email-icon {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(214, 214, 214, 1);
+    font-size: 18px;
+}
+
+.social-icons {
+    margin-top: 20px !important;
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 0;
+}
+
+.social-icons li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icons li i {
+    font-size: 20px;
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+    cursor: pointer;
 }

@@ -1,17 +1,19 @@
-
 .sign {
     margin-left: 10%;
 }
+
 @media (max-width: 899px) {
     .sign {
         margin-left: 1%;
     }
 }
-.Sign-up{
+
+.Sign-up {
     width: max-content;
-    background-color: blue;
+    background-color: #1572D3;
     color: white;
 }
+
 @media (min-width: 900px) {
     .sign {
         margin-left: 10%;
@@ -25,17 +27,30 @@
     .Sign-up {
         margin-right: 150px;
     }
-    .navbar-brand{
+
+    .navbar-brand {
         margin-left: 100px;
     }
 }
-.navbar{
+
+.navbar {
     background-color: white !important;
     margin: 20px 0px 20px 0px;
 }
+
 .nav-link {
-  white-space: nowrap;
+    white-space: nowrap;
+    cursor: pointer;
+    pointer-events: auto;
 }
-.navbar-brand{
-    color: blue;
+
+.navbar-brand {
+    color: #1572D3;
+}
+.navbar {
+  position: relative;
+  top: 0;
+  width: 100%;
+  z-index: 1030;
+  background-color: transparent !important;
 }

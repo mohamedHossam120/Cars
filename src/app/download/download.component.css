@@ -1,14 +1,26 @@
-.title{
+.container {
+    margin-top: 200px;
+}
+
+.title {
     font-size: 25px;
     font-weight: bold;
 }
-.free{
-    color: blue;
+@media(max-width:800px){
+    .title{
+        margin-left: 10%;
+    }
 }
-.par1{
+
+.free {
+    color: rgba(21, 114, 211, 1);
+}
+
+.par1 {
     font-size: 15px;
     font-weight: 500;
 }
+
 .btns {
     display: flex;
     gap: 15px;
@@ -48,14 +60,16 @@
     gap: 6px;
     margin-top: 3px;
 }
-.inputs{
+
+.inputs {
     display: flex;
     justify-content: space-around;
-    align-items:center;
+    align-items: center;
     flex-direction: column;
     margin-right: 25%;
 }
-.inputs input{
+
+.inputs input {
     height: 40px;
     width: 300px;
     font-size: 18px;
@@ -65,12 +79,34 @@
     color: #000;
     background-color: rgb(183, 211, 253);
     border: none;
+    padding: 20px;
+
 }
-.inputs button{
+
+.inputs button {
     margin-top: 30px;
     width: 200px;
 }
-.download img{
-    width: 100%;
-    margin-top: 100px;
+
+@media(min-width:700px) {
+    .download img {
+        width: 80%;
+        margin-left: 40%;
+        bottom: 0;
+    }
+}
+@media(max-width:900px) {
+    .download img {
+        width: 80%;
+        margin-left: 10%;
+        bottom: 0;
+    }
+}
+
+input::placeholder {
+    color: black;
+}
+
+.send {
+    margin-bottom: 40px;
 }

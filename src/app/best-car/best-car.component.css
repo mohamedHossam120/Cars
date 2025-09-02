@@ -1,41 +1,50 @@
-.car img{
-   width: 100%;
+.car img {
+    width: 100%;
 }
-.car{
-    margin-top:100px;
+
+.car {
+    margin-top: 100px;
 }
-.btn-blue{
-    color: rgb(0, 0, 197);
-    background-color: rgb(172, 172, 255);
+
+.btn-blue {
+    color: rgba(21, 114, 211, 1);
+    background-color: rgb(231, 242, 255);
     width: fit-content;
     height: fit-content;
-    padding: 5px;
+    padding: 10px 25px;
+    border-radius: 15px;
 }
-.pars{
+
+.pars {
     margin-top: 5%;
     padding-left: 10%;
     font-size: 20px;
     letter-spacing: 2px;
     font-weight: bold;
 }
-.par{
+
+.par {
     margin-top: 5%;
 }
-.par2{
+
+.par2 {
     display: flex;
     flex-direction: row;
 }
-.par2 .logo{
-   color: blue;
-   background-color: rgb(181, 181, 255);
-   height: max-content;
-   width: max-content;
-   padding: 15px 15px;
-   border-radius: 10px;
-   margin-top: 3%;
-   margin-right: 5%;
+
+.par2 .logo {
+    color: rgba(21, 114, 211, 1);
+    background-color: rgb(231, 242, 255);
+    height: max-content;
+    width: max-content;
+    padding: 15px 15px;
+    border-radius: 10px;
+    margin-top: 3%;
+    margin-right: 5%;
 }
-.detail2{
+
+.detail2 {
     font-size: 12px;
     letter-spacing: 0px;
+    color: rgb(175, 175, 175);
 }
