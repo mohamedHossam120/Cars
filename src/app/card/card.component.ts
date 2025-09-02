@@ -10,10 +10,10 @@ import { CarsService } from 'src/services/cars.service';
 export class CardComponent {
    cars:any[]=[];
    images: string[] = [
-  '../../assets/car-card1.png',
-  '../../assets/car-card2.png',
-  '../../assets/car-card3.png',
-  '../../assets/car-card4.png'
+  'assets/car-card1.png',
+  'assets/car-card2.png',
+  'assets/car-card3.png',
+  'assets/car-card4.png'
 ];
    constructor(private _carsService:CarsService){
     this._carsService.getCars().subscribe({
